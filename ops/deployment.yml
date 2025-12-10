@@ -23,4 +23,9 @@ spec:
             configMapKeyRef:
               name: backend-config
               key: port
+        - name: DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              name: backend-config-secret
+              key: database_url
        
