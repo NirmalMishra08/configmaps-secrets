@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-lb # Correct indentation
+spec:
+  type: LoadBalancer # Correct capitalization (or lowercase 'loadbalancer' also works, but LoadBalancer is common)
+  selector:
+    app: ecom-backend # Correct indentation for selector key-value pairs
+  ports: # 'ports' must be an array (list) directly under 'spec'
+    - protocol: TCP
+      port: 80
+      targetPort: 8000

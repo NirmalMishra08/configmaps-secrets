@@ -36,7 +36,7 @@ func (a *Application) homeHandler(w http.ResponseWriter, r *http.Request) {
 }
 
 func main() {
-	err := godotenv.Load()
+	err := godotenv.Load("./secret/.env")
 	if err != nil {
 		fmt.Errorf("Unable to load .env file")
 	}
